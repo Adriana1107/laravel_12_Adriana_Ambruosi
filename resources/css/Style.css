@@ -1,0 +1,16 @@
+body{
+
+    background-color: rgb(213, 84, 84);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+}
+
+.title{
+    
+    color: black;
+}
+
+.card-title {
+    font-weight: 700;
+}
+
