@@ -6,7 +6,7 @@
             </h2>
             @foreach ($tags as $tag )
             <div class="col-12 col-md-4 d-flex justify-content-center mb-4">
-                <a href="{{ route('Tags.show', $tag) }}" class="h-100 text-decoration-none">
+                <a href="{{ route('tags.show', $tag) }}" class="h-100 text-decoration-none">
                     <div class="mx-auto d-flex justify-content-center">
                         <h3 class="text-white">{{ $tag->name }}</h3>
                     </div>

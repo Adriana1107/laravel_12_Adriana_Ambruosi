@@ -10,18 +10,18 @@ class TagController extends Controller
 {
       public function create()
     {
-        return view('Tags.create');
+        return view('tags.create');
     }
 
     public function index ()
     {
         $tags = Tag::all()->sortBy('name');
-        return view ('Tags.index', compact('tags'));
+        return view ('tags.index', compact('tags'));
     }
 
 
     public function show(Tag $tag){
-        return view ('Tags.show', compact('tags'));
+        return view ('tags.show', compact('tag'));
     }
 
 
@@ -29,11 +29,11 @@ class TagController extends Controller
     {
         $request->validate([
                 'name' => 'required'
-            ]);
+        ]);
         Tag::create([
             'name' => $request->name
         ]);
-        return redirect()->route('home')->with('successMessage', 'hai creato il tuo tag');
+        return redirect()->route('tags.index')->with('successMessage', 'hai creato il tuo tag');
     }
 
 }

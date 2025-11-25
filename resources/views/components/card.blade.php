@@ -8,26 +8,25 @@
     <div class="d-flex mt-2">
         <p><strong>Tag:</strong></p>
         @forelse ($article->tags as $tag)
-        <a href="{{ route('Tags.show', $tag) }}">{{ $tag->name }}</a>
+        <a href="{{ route('tags.show', $tag) }}">{{ $tag->name }}</a>
         @empty
         <span class="text-muted">Nessuna</span>
         @endforelse
     </div>
+              
+    <div class="col-12 col-md-4 d-flex">
+         <a href="{{ route('articles.edit', $article) }}" class="btn btn-warning mt-3">Modifica</a>
+          <a href="{{ route('articles.show', $article) }}" class="btn btn-primary mt-3">Dettagli</a>
+          <form action="{{ route('articles.destroy', $article) }}"
+                method="POST"
+                style="display:inline"
+                onsubmit="return confirm('Vuoi davvero eliminare questo articolo?')">
+            @csrf
+            @method('DELETE')
             
-
-          
-        <div class="col-12 col-md-4 d-flex">
-            <a href="{{ route('articles.edit', $article) }}" class="btn btn-warning mt-3">Modifica</a>
-            <a href="{{ route('articles.show', $article) }}" class="btn btn-primary mt-3">Dettagli</a>
-           <form action="{{ route('articles.destroy', $article) }}"
-                  method="POST"
-                  style="display:inline"
-                  onsubmit="return confirm('Vuoi davvero eliminare questo articolo?')">
-              @csrf
-              @method('DELETE')
-              <button class="btn btn-danger mt-3">Elimina</button>
+            <button class="btn btn-danger mt-3">Elimina</button>
             </form>
-        </div>
-</div>
-</div>
+       </div>
+    </div>
+  </div>
 </div>

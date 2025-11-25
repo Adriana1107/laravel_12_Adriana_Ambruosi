@@ -6,6 +6,7 @@
         <div class="row justify-content-center">
             @forelse( $tag->articles as $article)
             <div class="col-12 col-md-4">
+                <x-card :article="$article" />
             </div>
             @empty
             <div class="col-12 col-md-4 text-center">

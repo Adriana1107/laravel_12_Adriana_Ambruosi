@@ -2,6 +2,8 @@
 
 namespace App\Models;
 
+
+use App\Models\Tag;
 use Illuminate\Database\Eloquent\Model;
 
 class Article extends Model
@@ -10,7 +12,6 @@ class Article extends Model
     'title',
     'body',
     'subtitle',
-    'user_id'
     ];
 
 
@@ -19,9 +20,4 @@ class Article extends Model
         return $this->belongsToMany(Tag::class);
     }
 
-
-    public function user()
-    {
-        return $this->belongsTo(User::class);
-    }
 }

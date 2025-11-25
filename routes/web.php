@@ -20,7 +20,7 @@ Route::put('/articles/{article}', [ArticleController::class, 'update'])->name('a
 Route::delete('/articles/{article}', [ArticleController::class, 'destroy'])->name('articles.destroy');
 
 
-Route::get('/Tags/create', [TagController::class, 'create'])->name('Tags.create');
-Route::post('/Tags', [TagController::class, 'store'])->name('Tags.store');
-Route::get('/Tags/index', [TagController::class, 'index'])->name('Tags.index');
-Route::get('/Tags/show/{Tag}', [TagController::class, 'show'])->name('Tags.show');
+Route::get('/tags/create', [TagController::class, 'create'])->name('tags.create');
+Route::post('/tags', [TagController::class, 'store'])->name('tags.store');
+Route::get('/tags/index', [TagController::class, 'index'])->name('tags.index');
+Route::get('/tags/show/{tag}', [TagController::class, 'show'])->name('tags.show');

@@ -28,16 +28,16 @@
 
                 
                 <div class="mb-3">
-                    <label class="form-label mt-3 display-6">tag</label>
-                </div>
-                
-                <div class="mb-3">
-                        @foreach ($tags as $tag)
+                    @foreach ($tags as $tag)
                         <input type="checkbox" id="{{ 'tagCheck' . $tag->id}}" name="tags[]" value="{{ $tag->id }}">
                         <label for="{{ 'tagCheck' . $tag->id}}">{{ $tag->name }}</label>
                         @endforeach
-
                 </div>
+                
+                
+                       
+
+                
 
                 
                 <button class="btn btn-success mt-3">Salva</button>

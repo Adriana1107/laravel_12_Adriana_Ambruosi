@@ -15,6 +15,7 @@
           <a class="nav-link" href="{{ route('articles.create') }}">Crea articolo</a>
         </li>
         
+        
      
 
       
@@ -23,12 +24,12 @@
             Tag
           </a>
           <ul class="dropdown-menu">
-              <li><a href="{{ route('Tags.create') }}" class="dropdown-item">aggiungi un tag</a></li >
-              <li><a href="{{ route('Tags.index') }}" class="dropdown-item">tutti i tag</a></li >
+              <li><a href="{{ route('tags.create') }}" class="dropdown-item">aggiungi un tag</a></li >
+              <li><a href="{{ route('tags.index') }}" class="dropdown-item">tutti i tag</a></li >
         
           </ul>
       </li>
-      
+      </ul>
     </div>
   </div>
 </nav>

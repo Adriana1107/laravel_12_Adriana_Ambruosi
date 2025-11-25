@@ -5,8 +5,7 @@ namespace App\Http\Controllers;
 use App\Models\Tag;
 use App\Models\Article;
 use Illuminate\Http\Request;
-use App\Http\Controllers\Controller;
-use Illuminate\Support\Facades\Auth;
+
 
 class ArticleController extends Controller
 {
@@ -30,7 +29,7 @@ class ArticleController extends Controller
             'title' => 'required|max:255',
             'subtitle' => 'required|max:255',
             'body' => 'required',
-            'tags' => 'array',
+            'tags' => 'nullable|array',
             
             
         ]);
@@ -71,6 +70,7 @@ class ArticleController extends Controller
                 'title' => 'required|max:255',
                 'subtitle' => 'required|max:255',
                 'body' => 'required',
+                'tags' => 'nullable|array',
             ]);
             
             $article->update([
